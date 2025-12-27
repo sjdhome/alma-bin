@@ -1,0 +1,25 @@
+pkgbase = alma-bin
+	pkgdesc = AI Provider Management Desktop App
+	pkgver = 0.0.147
+	pkgrel = 1
+	url = https://github.com/yetone/alma
+	arch = x86_64
+	license = MIT
+	depends = gtk3
+	depends = libnotify
+	depends = nss
+	depends = libxss
+	depends = libxtst
+	depends = xdg-utils
+	depends = at-spi2-core
+	depends = util-linux-libs
+	depends = libsecret
+	depends = libappindicator-gtk3
+	provides = alma
+	conflicts = alma
+	options = !strip
+	options = !debug
+	source = alma-bin-0.0.147.deb::https://github.com/yetone/alma-releases/releases/download/v0.0.147/alma-0.0.147-linux-amd64.deb
+	sha256sums = 3707994f3205a426d9d87185a66f004a23fd2049e3794139512d381e101bda9c
+
+pkgname = alma-bin
