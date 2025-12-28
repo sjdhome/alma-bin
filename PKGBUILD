@@ -1,6 +1,6 @@
 # Maintainer: sjdhome <sjdhoome@gmail.com>
 pkgname=alma-bin
-pkgver=0.0.147
+pkgver=0.0.152
 pkgrel=1
 pkgdesc="AI Provider Management Desktop App"
 arch=('x86_64')
@@ -22,7 +22,7 @@ provides=('alma')
 conflicts=('alma')
 options=('!strip' '!debug')
 source=("${pkgname}-${pkgver}.deb::https://github.com/yetone/alma-releases/releases/download/v${pkgver}/alma-${pkgver}-linux-amd64.deb")
-sha256sums=('3707994f3205a426d9d87185a66f004a23fd2049e3794139512d381e101bda9c')
+sha256sums=('182b8a909aa75099a0d740f764ce4c064e87f5d91934aa14a9dbf5dd829bea51')
 
 package() {
     # Extract data from deb
