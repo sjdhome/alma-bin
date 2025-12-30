@@ -4,7 +4,7 @@ pkgver=0.0.163
 pkgrel=1
 pkgdesc="AI Provider Management Desktop App"
 arch=('x86_64')
-url="https://github.com/yetone/alma"
+url="https://github.com/yetone/alma-releases"
 license=('MIT')
 depends=(
     'gtk3'
